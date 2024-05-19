@@ -157,6 +157,6 @@ rb_sample_batch_size
     Type: Number (int).
     Example: 4.
 
-Note on Search Patterns
+## Note on Search Patterns
 
 The search patterns used in this configuration help to recognize various parameters through regular expressions. For example, the pattern for recognizing the DQN agent is dqn_agent|dqnagent|dqn|dqn-agent, meaning any string matching one of these subterms will be interpreted as a DQN agent.
